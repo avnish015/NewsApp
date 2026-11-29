@@ -1,0 +1,16 @@
+
+ENV["DEVELOPER_DIR"] = "/Applications/Xcode.app/Contents/Developer"
+
+default_platform(:ios)
+
+platform :ios do
+  desc "Runs when raise the PR"
+
+  before_all do
+    xcode_select("/Applications/Xcode.app")
+  end
+
+  lane :test do
+    scan(scheme: "News")
+  end
+end
