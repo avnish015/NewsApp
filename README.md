@@ -16,6 +16,6 @@ This application is a sample that showcases the MVVM design pattern combined wit
 
 <img width="500" alt="Screenshot 2024-07-04 at 16 14 10" src="https://github.com/avnish015/NewsApp/assets/17423820/d397701e-8410-497c-9e57-e76d5d9adeea">
 
-# Code Coverage
+# Code Coverages
 Device - iPhone 15, iOS - 17.0.1
 <img width="1141" alt="Screenshot 2024-03-21 at 12 24 31 PM" src="https://github.com/avnish015/NewsApp/assets/17423820/212ae837-2cd1-4544-ad2c-26b608675e1a">
